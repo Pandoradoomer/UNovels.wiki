@@ -4,7 +4,7 @@ Welcome to the documentation for UNovels, an open source Visual Novel (VN) creat
 
 Here you will find a range of tutorials and guides to help you get started with your project. 
 
-* Getting Started
+* [Getting Started](https://github.com/Pandoradoomer/UNovels/wiki/Getting-Started)
 * The Scene Graph
 * Creating a Scene
 * Command List (and how to use them)
