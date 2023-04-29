@@ -26,7 +26,7 @@ You should now have the full project opened in Unity!
 
 # Setting up the basics
 
-1. Choose menu: `UNovels | Initialise`
+1. Choose menu: `UNovels | Initialise`.
 
 ![Initialise](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/Getting_Started_Initialise.PNG)
 
@@ -34,13 +34,16 @@ You should now have the full project opened in Unity!
 
 ![Hierarchy after initialisation](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/Getting_Started_Hierarchy_Post-Initialisation.PNG)
 
-3. Choose menu: `UNovels | Open Scene Structure`
+3. Choose menu: `UNovels | Open Scene Structure`.
+
 ![Open Scene Structure](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/Getting_Started_Open_Scene_Structure.PNG)
 
 4. You should see something like this: 
+
 ![Scene Graph](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/Getting_Started_PostDock.PNG)
 
-5. Dock the window by dragging the small tab in the top-left next to the 'Scene' and 'Game' tabs
+5. Dock the window by dragging the small tab in the top-left next to the 'Scene' and 'Game' tabs.
+
 ![Dock](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/Getting_Started_Dock.PNG)
 
 6. Repeat steps 3-5, only this time choosing `UNovels | Open Character List`.
