@@ -70,4 +70,15 @@ To zoom, you can either use the mouse wheel, or the slider on the top left of th
 
 ## The Buttons
 
+The 'Save' button on the left does precisely what it says. It saves all the progress you've made. You should aim to click it periodically, as Unity has a tendency to be finicky, but don't worry too much about it. The scene graph also saves periodically, as well as whenever you exit it.
+
+The 'Recentre View' button allows you to find your way back to where the story start is. If you've zoomed and panned enough that you lost track of the beginning of your graph, you can click 'Recentre View' and the graph will be centred on your 'Story Start' block.
+
+![Scene Graph Recentre Before](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/SceneGraph_Recentre_Before.png)
+
+![Scene Graph Recentre After](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/SceneGraph_Recentre_After.png)
+
+The 'Rearrange Blocks' button also does what it says. It rearranges your blocks in a more organised way. How it does that, it tries to keep blocks that are linked close together, so that you don't have to do any untangling after the fact.
+
+![Scene Graph Rearrange After](https://github.com/Pandoradoomer/UNovels/blob/main/WikiImages/SceneGraph_Rearrange.PNG)
 
