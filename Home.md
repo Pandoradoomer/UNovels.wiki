@@ -9,4 +9,4 @@ Here you will find a range of tutorials and guides to help you get started with 
 * [Creating a Scene](https://github.com/Pandoradoomer/UNovels/wiki/Creating-a-Scene)
 * [Command List (and how to use them)](https://github.com/Pandoradoomer/UNovels/wiki/Commands)
 * [The Character List](https://github.com/Pandoradoomer/UNovels/wiki/The-Character-List)
-* User Settings
+* [User Settings](https://github.com/Pandoradoomer/UNovels/wiki/User-Settings)
