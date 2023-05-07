@@ -16,7 +16,7 @@ For safety reasons, the 'Is Start' property and the 'Linked Scene' cannot be man
 
 #Commands
 
-For commands see the [commands]() page.
+For commands see the [commands](https://github.com/Pandoradoomer/UNovels/wiki/Commands) page.
 
 
 
